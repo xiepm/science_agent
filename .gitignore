@@ -1,0 +1,40 @@
+# Local research, configuration and credentials
+/data/
+/runtime/
+/.cache/
+/.codex/
+/exports/
+/backups/
+.env
+.env.*
+*.local
+*.log
+*.pem
+*.key
+*.pfx
+*.kdbx
+auth.json
+
+# Packaging & development
+/dist/
+/build/
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.zip
+*.exe
+*.tgz
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Research documents and datasets do not belong in the distribution
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.ris
+*.bib
+*.sqlite*
