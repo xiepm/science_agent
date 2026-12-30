@@ -1,0 +1,9 @@
+# Manual installation into a regular Python environment.
+# The Windows portable installer uses tools/docs-windows-x64.lock.json.
+python-docx==1.2.0
+pypdf==7.4.2
+openpyxl==3.1.5
+lxml==6.2.1
+typing-extensions==4.16.0
+et-xmlfile==2.0.0
+defusedxml==0.7.1

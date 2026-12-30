@@ -1,0 +1,49 @@
+#header{gap:clamp(9px,1.3vw,24px)}
+.topTabs{gap:6px}.topTabs button{padding:0 9px}
+.cy-page{--shade:#f3f8f5;overflow-wrap:anywhere}
+.cy-page .split{flex-wrap:wrap}
+.cy-bar{display:flex;align-items:start;background:#e8f2ec;border:1px solid #dcebe1;padding:21px 5px 17px;border-radius:13px;margin:12px 0 17px}
+.cy-bar>div{width:20%;display:flex;align-items:center;flex-direction:column;position:relative;gap:6px;font-size:13px;font-weight:550;color:#4b6b60}
+.cy-bar>div:not(:last-child):after{content:"";position:absolute;left:calc(50% + 24px);width:calc(100% - 48px);border-top:1px solid #b9cec5;top:16px}
+.cy-bar b{display:grid;place-items:center;background:#fff;border:1px solid #cfdfd5;border-radius:50%;font:600 13px Consolas,monospace;width:34px;height:34px;color:var(--teal)}
+.cy-bar .doing b,.cy-bar .reached b{background:var(--teal);color:white;border-color:var(--teal)}.cy-bar .doing b{box-shadow:0 0 0 5px #c3ded1}
+.cy-bar>.reached:not(:last-child):after{border-color:var(--teal)}
+.cy-form,.cy-result{padding:clamp(17px,2vw,28px)}
+.cy-form .muted{margin-top:10px;line-height:1.8}
+.cy-form textarea{line-height:1.9}
+.cy-previous{border-left:3px solid #62a68e;padding:6px 14px;margin-top:10px;color:var(--second)}
+.cy-choice{display:flex;background:#f0f4f1;border:1px solid #e3eae5;padding:4px;border-radius:11px;gap:3px}
+.cy-choice>button{flex:1;font-size:13px;color:#4c625b}
+.cy-choice .chosen{background:white;font-weight:600;color:var(--teal);box-shadow:0 1px 5px #17302319}
+.cy-help{font-size:13px;color:var(--second);padding:12px 0 4px;line-height:1.8}
+.cy-info{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.cy-info button{color:var(--teal)}
+.cy-start{margin-top:17px;padding-top:17px;border-top:1px solid var(--line)}
+.cy-start select{width:86px}
+.cy-start span{font-size:13px;color:var(--second)}
+.cy-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
+.cy-form #cyNumbers input{padding:7px 10px}
+.cy-section{border-top:1px solid var(--line);margin-top:17px;padding-top:16px}
+.cy-section h3{display:flex;align-items:center;gap:10px;font-size:15px;margin-bottom:12px}
+.cy-section em{color:var(--teal);font:600 13px Consolas;background:var(--pale);border-radius:6px;padding:4px 6px}
+.cy-result p{margin:6px 0}.cy-result .cy-subject{font-size:17px;line-height:1.65;margin-top:10px}
+.cy-line{display:grid;grid-template-columns:74px 1fr;line-height:1.85;margin:7px 0}
+.cy-line>span{color:var(--muted);font-size:13px;padding-top:1px}
+.cy-line div{white-space:pre-wrap}
+.cy-section:last-of-type{padding:15px;background:var(--shade);border:0;border-radius:10px}
+.cy-result summary{color:var(--teal);font-size:13px;margin-top:8px}
+.cy-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:11px}
+.cy-facts>div{padding:12px;background:var(--shade);border-radius:8px}
+.cy-facts strong{font:600 20px Consolas;color:var(--teal)}.cy-facts label{font-size:12px;color:var(--muted)}
+.cy-evidence{margin:12px 0;padding:12px 15px 10px;background:var(--shade);border-radius:10px}
+.cy-evidence span,.cy-evidence details,.cy-result details{font-size:13px;color:var(--second)}
+.cy-evidence blockquote{margin:6px 0;line-height:1.7}
+.cy-actions{margin-top:20px}
+.cy-verdict{font-size:14px;color:var(--dark)}
+@media(max-width:1400px){#header{gap:11px}.topTabs{gap:2px}.topTabs button{padding:0 7px}.tools{gap:3px}.projectBtn{max-width:160px}}
+@media(max-width:1250px){.topTabs button svg{display:none}.topTabs button{gap:0}#header .projectBtn{max-width:135px}}
+@media(min-width:891px) and (max-width:1100px){.brand{width:auto}.topTabs button{font-size:13px;padding:0 7px}.projectSettings{display:none}.projectBtn{max-width:120px}#header{gap:8px}}
+@media(min-width:746px) and (max-width:890px){#header{gap:3px}.topTabs button{padding:0 5px}.brand img{display:none}.projectSettings{display:none}#header .projectBtn{max-width:105px}}
+@media(max-width:745px){.topTabs button{font-size:12px;padding:0 4px;gap:0}.topTabs{gap:0}#header{gap:4px}#header .projectBtn{max-width:26vw}}
+@media(max-width:560px){.cy-form,.cy-result{padding:15px}.cy-bar>div{font-size:11px}.cy-choice button{font-size:12px;padding:8px 3px}.cy-choice svg{display:none}.cy-line{display:block}.cy-line>span{display:block;font-size:12px}.cy-pair{grid-template-columns:1fr}.cy-bar>div:not(:last-child):after{left:calc(50% + 18px);width:calc(100% - 36px)}.cy-facts>div{padding:8px}.cy-facts strong{font-size:16px}.cy-start .primary{font-size:13px;padding:9px 10px}}
+@media(max-width:380px){.topTabs button{font-size:11px;padding:0 2px}.tools .projectSettings{display:none}}
